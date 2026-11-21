@@ -2,7 +2,7 @@
 
 Official implementation of **TwinPrune**, accepted at **NeurIPS 2026 (Poster)**.
 
-[Kai Liu](https://kai-liu.cn), Anqi Li, [Junxian Li](https://lijunxian111.github.io), [Zhixin Wang](https://scholar.google.com/citations?user=tZS6bPMAAAAJ&hl=en&oi=sra), [Zhikai Chen](https://scholar.google.com/citations?hl=en&user=6EW56pIAAAAJ), [Renjing Pei](https://scholar.google.com/citations?hl=en&user=zEEMPUUAAAAJ&view_op=list_works&sortby=pubdate), [Yulun Zhang](https://yulunzhang.com)
+[Kai Liu](https://kai-liu.cn), [Anqi Li](https://starrywiki.github.io), [Junxian Li](https://lijunxian111.github.io), [Zhixin Wang](https://scholar.google.com/citations?user=tZS6bPMAAAAJ&hl=en&oi=sra), [Zhikai Chen](https://scholar.google.com/citations?hl=en&user=6EW56pIAAAAJ), [Renjing Pei](https://scholar.google.com/citations?hl=en&user=zEEMPUUAAAAJ&view_op=list_works&sortby=pubdate), [Yulun Zhang](https://yulunzhang.com)
 
 [Paper](https://arxiv.org/abs/2610.17530) · [Implementation](src/) · [Reproduction](REPRODUCE.md)
 
